@@ -1,0 +1,12 @@
+F:\projet\ppe3\Gest-Container\DB_THOLDI\bin\Debug\net8.0\DB_THOLDI.deps.json
+F:\projet\ppe3\Gest-Container\DB_THOLDI\bin\Debug\net8.0\DB_THOLDI.dll
+F:\projet\ppe3\Gest-Container\DB_THOLDI\bin\Debug\net8.0\DB_THOLDI.pdb
+F:\projet\ppe3\Gest-Container\DB_THOLDI\obj\Debug\net8.0\DB_THOLDI.GeneratedMSBuildEditorConfig.editorconfig
+F:\projet\ppe3\Gest-Container\DB_THOLDI\obj\Debug\net8.0\DB_THOLDI.AssemblyInfoInputs.cache
+F:\projet\ppe3\Gest-Container\DB_THOLDI\obj\Debug\net8.0\DB_THOLDI.AssemblyInfo.cs
+F:\projet\ppe3\Gest-Container\DB_THOLDI\obj\Debug\net8.0\DB_THOLDI.csproj.CoreCompileInputs.cache
+F:\projet\ppe3\Gest-Container\DB_THOLDI\obj\Debug\net8.0\DB_THOLDI.dll
+F:\projet\ppe3\Gest-Container\DB_THOLDI\obj\Debug\net8.0\refint\DB_THOLDI.dll
+F:\projet\ppe3\Gest-Container\DB_THOLDI\obj\Debug\net8.0\DB_THOLDI.pdb
+F:\projet\ppe3\Gest-Container\DB_THOLDI\obj\Debug\net8.0\ref\DB_THOLDI.dll
+F:\projet\ppe3\Gest-Container\DB_THOLDI\obj\Debug\net8.0\DB_THOLDI.csproj.AssemblyReference.cache
